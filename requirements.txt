@@ -1,0 +1,19 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+psycopg2-binary
+alembic
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+pydantic[email]
+redis
+websockets
+celery
+python-dotenv
+email-validator
+# Optional - for QR code generation
+qrcode[pil]
+# Optional - for CSV bulk menu upload
+pandas

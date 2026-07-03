@@ -1,0 +1,16 @@
+from sqlalchemy import Column, Integer, String
+from app.config.database import Base
+
+
+class Offer(Base):
+
+    __tablename__ = "offers"
+    __table_args__ = {'extend_existing': True}
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    title = Column(String)
+
+    image = Column(String)
+
+    description = Column(String)
